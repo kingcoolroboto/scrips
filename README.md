@@ -1,0 +1,2 @@
+# scrips
+my linux scrips
